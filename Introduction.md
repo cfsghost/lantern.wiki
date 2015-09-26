@@ -1,5 +1,3 @@
-# Introduction
-
 An isomorphic web application built with modern technologies, which contains basic functionality, fundamental design and workable architecture. Good to be used to create your project quickly.
 
 ## Isomorphic and FLUX Way
