@@ -12,6 +12,10 @@ The callback hell are not there anymore. The generator is widely used in this pr
 
 Not only technique things, but also UI design is pretty cool in Lantern project. The framework that Semantic UI bring us fantastic frontend user interface, even better than bootstrap and other UI framework.
 
+## Third Party Authorization
+
+User might already have an account on some popular services (Facebook, Google, LinkedIn and Github). Third party authorization support is allowing people signing in with these exists accounts rather than typing username and password. 
+
 ## Internationalization (I18N)
 
 I18N architecture was already implemented in Lantern project. It is quite easy to realize Internationalization and localization support for web service.
