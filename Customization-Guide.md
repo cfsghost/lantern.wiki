@@ -33,4 +33,17 @@ The folder structure:
 * less
 * translations
 
-### React
+### React and FLUX
+
+Front-end things are mainly React components and FLUX in the `./src/js` directory, so you can see the folder structure like below:
+
+* components
+* actions
+* stores
+* extensions
+
+### Fluky
+
+Lantern is using [Fluky](https://github.com/cfsghost/fluky) as FLUX framework. No matter what you like or not, Fluky is suitable with isomorphic application. The event-based design is making us be able to record behaviors and state which is triggered by React components.
+
+With singleton, we can attach rich functions and methods to Fluky instance, I18n and API requests can be implemented easily.
