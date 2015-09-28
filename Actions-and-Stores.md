@@ -7,14 +7,14 @@ Create a new JavaScript file in the `./src/js/actions`, and write a generator fu
 
 Example __foo.js__:
 ```js
-import default function *() {
+export default function *() {
 
 };
 ```
 
 ### Step 2: Listen to Action Event
 ```js
-import default function *() {
+export default function *() {
     this.on('action.Foo.doSomething', function *() {
         // do something...
     });
@@ -23,7 +23,7 @@ import default function *() {
 
 ### Step 3: Forward Event to Store if Necessary
 ```js
-import default function *() {
+export default function *() {
     this.on('action.Foo.doSomething', function *() {
         this.dispatch('store.Foo.doSomething');
     });
@@ -53,7 +53,7 @@ import default function *() {
 
 ### Step 2: Listen to Store Event
 ```js
-import default function *() {
+export default function *() {
     this.on('store.Foo.doSomething', function *() {
         // do something...
     });
@@ -62,7 +62,7 @@ import default function *() {
 
 ### Step 3: Create a State to Store Data with initial values
 ```js
-import default function *() {
+export default function *() {
     var store = this.State('Foo', {
         key1: 100,
         key2: 'Hello'
@@ -76,7 +76,7 @@ import default function *() {
 
 ### Step 4: Getting and Updating State
 ```js
-import default function *() {
+export default function *() {
     var store = this.getState('Foo', {
         key1: 100,
         key2: 'Hello'
