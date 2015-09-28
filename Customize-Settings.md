@@ -32,7 +32,7 @@ The First thing you have to do is give the service a name, set up external URL a
 }
 ```
 
-## Session
+## Session Settings
 
 Session is used to preserve login state and store user data. For safety, a secret key was needed to encrypt session data in the cookie. Multiple key was supported, writing all in the array is good.
 
@@ -45,3 +45,14 @@ Session is used to preserve login state and store user data. For safety, a secre
 }
 ```
 Note that people can hack your service if they get your secret key.
+
+## Database Settings
+
+* `uri` - Database URI
+
+```
+"database": {
+    "uri": "mongodb://<HOST>:<PORT>/<DATABASE>"
+}
+```
+Note that Lantern only supports MongoDB to store all of data.
