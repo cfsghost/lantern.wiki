@@ -6,14 +6,14 @@ With API Request Extension provided, you can send request to server and access A
 In fact, this extension is based on `superagent`, the most of superagent methods can be used directly. All of methods will return a `thunk`, you have to call with `yield` in generator function.
 
 ### GET
-```fs
+```js
 var res = yield Fluky.request
     .get('/apis/article/1')
     .query();
 ```
 
 ### POST
-```fs
+```js
 var res = yield Fluky.request
     .post('/apis/article')
     .send({
@@ -23,7 +23,7 @@ var res = yield Fluky.request
 ```
 
 ### PUT
-```fs
+```js
 var res = yield Fluky.request
     .put('/apis/article')
     .send({
@@ -33,8 +33,31 @@ var res = yield Fluky.request
 ```
 
 ### DELETE
-```fs
+```js
 var res = yield Fluky.request
     .del('/apis/article/1')
     .query();
+```
+
+## Send Request from Stores
+Here is an example to show how to send a request from store:
+```js
+export default function *() {
+    this.on('store.Foo.doSomething', function *() {
+        try {
+            var res = yield this.request
+                .get('/apis/article/1')
+                .query();
+
+            console.log(res.body);
+        } catch(e) {
+            switch(e.status) {
+            case 500:
+            case 400:
+                console.log('Something\' wrong');
+                break;
+            }
+        }
+    });
+};
 ```
