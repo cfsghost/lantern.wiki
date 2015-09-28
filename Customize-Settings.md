@@ -34,7 +34,7 @@ The First thing you have to do is give the service a name, set up external URL a
 
 ## Session
 
-Session is used to preserve login state and store user data. For safety, a secret key was needed to encrypt session data in the cookie. Multiple key was supported, writing in the array is good.
+Session is used to preserve login state and store user data. For safety, a secret key was needed to encrypt session data in the cookie. Multiple key was supported, writing all in the array is good.
 
 ```
 "session": {
