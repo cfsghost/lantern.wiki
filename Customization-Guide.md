@@ -21,7 +21,7 @@ For isomorphic application, React is doing the page rendering work on client-sid
 
 ## Library
 
-`./lib` stores all common functions you might use in the development.
+`./lib` stores all common functions you might use during development.
 
 ## Rendering
 
