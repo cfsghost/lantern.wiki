@@ -64,7 +64,7 @@ export default function *() {
 ### Step 3: Create a State to Store Data with initial values
 ```js
 export default function *() {
-    var store = this.State('Foo', {
+    var store = this.getState('Foo', {
         key1: 100,
         key2: 'Hello'
     });
