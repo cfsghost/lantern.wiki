@@ -23,3 +23,19 @@ ES6:
 ```js
 export default {};
 ```
+
+## Anonymous Function
+
+Traditional:
+```js
+function() {
+    // Do something...
+}
+```
+
+ES6:
+```js
+() => {
+    // Do something...
+}
+```
