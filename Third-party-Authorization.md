@@ -2,3 +2,21 @@ Third-party authorization is a way to sign in without signing up process. It mak
 
 In order to enable this feature, you must register for API access key on third-party service its developer page and modify configuration file in the `./configs`.
 
+## Github
+
+1. Go to [Developer Settings](https://github.com/settings/developers)
+2. Click [Register new application](https://github.com/settings/applications/new) button
+3. Type basic information about your service
+4. Set Authorization callback URL to `http://<EXTERNAL URL>/auth/github/callback`
+5. Register
+6. You can get `ClientID` and `clientSecret`, copy it and replace original settings in configuration file.
+
+```js
+"authorization": {
+	"github": {
+		"enabled": true,
+		"clientID": "<CLIENT ID>",
+		"clientSecret": "<CLIENT SECRET>"
+	}
+}
+```
