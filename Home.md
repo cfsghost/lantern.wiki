@@ -13,3 +13,6 @@ Here is the documentation for people who want to do secondary development work w
 * [Actions and Stores](https://github.com/cfsghost/lantern/wiki/Actions-and-Stores)
 * [API Requests](https://github.com/cfsghost/lantern/wiki/API-Requests)
 * [I18n](https://github.com/cfsghost/lantern/wiki/I18n-and-Localization)
+
+**For deployment**
+* [Production](https://github.com/cfsghost/lantern/wiki/Production)
