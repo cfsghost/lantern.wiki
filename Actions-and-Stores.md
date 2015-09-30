@@ -1,6 +1,10 @@
 ![FLUX Pattern](https://facebook.github.io/flux/img/flux-simple-f8-diagram-with-client-action-1300w.png)
 FLUX pattern is the fundamental architecture Lantern used, which includes `Actions`, `Stores` and `Views`, the data flow in only one direction on. With Fluky, everything is asynchronous event. Actions and stores are easily created with event listening mechanism.
 
+## Implementation
+
+Fluky Lantern used is an event-based FLUX framework that implemented __Actions__ and __Stores__ with general event mechanism. All of actions and stores are processed by passing event dispatcher.
+
 ## Actions
 
 ### Step 1: Create a Action File
