@@ -1,6 +1,6 @@
 Actually, Lantern was created for secondary development, developer can do customization work for own web service which is based on this project.
 
-## Settings
+## Configurations
 
 See [Configurations](https://github.com/cfsghost/lantern/wiki/Configurations) for details.
 
