@@ -6,7 +6,7 @@ Currently, Lantern have implemented third-party authorization for Github, Google
 
 ## Github
 
-1. Go to [Developer Settings](https://github.com/settings/developers)
+1. Go to [Developer Settings](https://github.com/settings/developers) page on Github website
 2. Click [Register new application](https://github.com/settings/applications/new) button
 3. Type basic information about your service
 4. Set Authorization callback URL to `http://<EXTERNAL URL>/auth/github/callback`
