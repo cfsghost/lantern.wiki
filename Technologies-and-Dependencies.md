@@ -12,6 +12,7 @@
 ## Dependencies
 
 * Node.js 0.12+ or io.js
+* Mongoose
 * Fluky - Event-based framework for flux data flow pattern
 * react-router - router for React
 * babel - Used to support ES6+
