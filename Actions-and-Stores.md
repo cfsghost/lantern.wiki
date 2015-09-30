@@ -51,7 +51,7 @@ Create a new JavaScript file in the `./src/js/stores`, and write a generator fun
 
 Example __foo.js__:
 ```js
-import default function *() {
+export default function *() {
 
 };
 ```
