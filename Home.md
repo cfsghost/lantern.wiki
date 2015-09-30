@@ -9,6 +9,7 @@ Here is the documentation for people who want to do secondary development work w
 
 **For developer:**
 * [Customization Guide](https://github.com/cfsghost/lantern/wiki/Customization-Guide)
+* [Third-party Authorization Enabling](https://github.com/cfsghost/lantern/wiki/Third-party-Authorization)
 * [ECMAScript 6 and 7](https://github.com/cfsghost/lantern/wiki/ES6-and-ES7)
 * [Actions and Stores](https://github.com/cfsghost/lantern/wiki/Actions-and-Stores)
 * [API Requests](https://github.com/cfsghost/lantern/wiki/API-Requests)
