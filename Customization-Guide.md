@@ -2,7 +2,7 @@ Actually, Lantern was created for secondary development, developer can do custom
 
 ## Settings
 
-See [Customize Settings](https://github.com/cfsghost/lantern/wiki/Customize-Settings) for details.
+See [Configurations](https://github.com/cfsghost/lantern/wiki/Customize-Settings) for details.
 
 ## Database (Models)
 
