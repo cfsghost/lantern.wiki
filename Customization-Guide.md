@@ -43,9 +43,9 @@ For isomorphic application, React is doing the page rendering work on client-sid
 All of pages need to be rendered on server and client both are put in the `./src` directory. It includes `less`, `Images`, `JavaScript` and `Translations`.
 
 The folder structure:
-* js
+* js (React Components and FLUX things)
 * images
-* less
+* less (CSS)
 * translations
 
 ### React and FLUX
