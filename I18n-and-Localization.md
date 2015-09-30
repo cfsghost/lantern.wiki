@@ -6,7 +6,7 @@ All of translation are stored in the `./src/translations`, developer and transla
 
 You can found a React component `I18n` out there:
 ```js
-import 'I18n' from 'Extension/I18n.jsx';
+import I18n from 'Extension/I18n.jsx';
 ```
 
 ### Use with React Component
