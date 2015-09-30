@@ -6,7 +6,22 @@ See [Configurations](https://github.com/cfsghost/lantern/wiki/Configurations) fo
 
 ## Database (Models)
 
-You can modify the database schema to fit for purpose what you want. All of the schema files are store in the `./models` directory which contains `member`, `permissions` and `role` by default.
+You can modify the database schema to fit for purpose what you want. All of the schema files are stored in the `./models` directory which contains `member`, `permissions` and `role` by default.
+
+Models are defined by using Mongoose style object, it looks like below:
+```js
+var mongoose require('mongoose');
+var Schema = mongoose.Schema;
+
+var Foo = new mongoose.Schema({
+	name: String,
+	count: Number,
+	disabled: { type: Boolean, default: false },
+	updated: { type: Date, default: Date.now }
+});
+
+module.exports = mongoose.model('Foo', Foo);
+```
 
 ## Routes
 
