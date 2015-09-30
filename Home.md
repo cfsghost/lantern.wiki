@@ -5,3 +5,11 @@ Here is the documentation for people who want to do secondary development work w
 **Quick Start:**
 * [Installation Guide](https://github.com/cfsghost/lantern/wiki/Installation-Guide)
 * [Configurations](https://github.com/cfsghost/lantern/wiki/Configurations)
+* [Administrator Account](https://github.com/cfsghost/lantern/wiki/Administrator-Account)
+
+**For developer:**
+* [Customization Guide](https://github.com/cfsghost/lantern/wiki/Customization-Guide)
+* [ECMAScript 6 and 7](https://github.com/cfsghost/lantern/wiki/ES6-and-ES7)
+* [Actions and Stores](https://github.com/cfsghost/lantern/wiki/Actions-and-Stores)
+* [API Requests](https://github.com/cfsghost/lantern/wiki/API-Requests)
+* [I18n](https://github.com/cfsghost/lantern/wiki/I18n-and-Localization)
