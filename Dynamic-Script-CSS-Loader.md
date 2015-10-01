@@ -1,4 +1,4 @@
-There are some script and css files we want to load dynamically when specific react component is being initialized. Lantern provided a extension `Loader` to do this work for developer.
+There are some script and css files required we want to load dynamically when specific react component is being initialized. Lantern provided a extension `Loader` to do this work for developer.
 
 ## Import Loader Extension
 
