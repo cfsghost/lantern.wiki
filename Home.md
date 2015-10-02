@@ -15,6 +15,7 @@ Here is the documentation for people who want to do secondary development work w
 * [API Requests](https://github.com/cfsghost/lantern/wiki/API-Requests)
 * [I18n](https://github.com/cfsghost/lantern/wiki/I18n-and-Localization)
 * [Dynamic Frontend File Loader](https://github.com/cfsghost/lantern/wiki/Dynamic-Frontend-File-Loader)
+* [Permissions](https://github.com/cfsghost/lantern/wiki/Permissions)
 
 **For deployment**
 * [Production](https://github.com/cfsghost/lantern/wiki/Production)
