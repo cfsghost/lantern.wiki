@@ -4,3 +4,17 @@
 * [Configurations](https://github.com/cfsghost/lantern/wiki/Configurations)
 * [Administrator Account](https://github.com/cfsghost/lantern/wiki/Administrator-Account)
 * [Troubleshooting](https://github.com/cfsghost/lantern/wiki/Troubleshooting)
+
+# For developer
+* [Customization Guide](https://github.com/cfsghost/lantern/wiki/Customization-Guide)
+* [Debugging](https://github.com/cfsghost/lantern/wiki/Debugging)
+* [Third-party Authorization Enabling](https://github.com/cfsghost/lantern/wiki/Third-party-Authorization)
+* [ECMAScript 6 and 7](https://github.com/cfsghost/lantern/wiki/ES6-and-ES7)
+* [Actions and Stores](https://github.com/cfsghost/lantern/wiki/Actions-and-Stores)
+* [API Requests](https://github.com/cfsghost/lantern/wiki/API-Requests)
+* [I18n](https://github.com/cfsghost/lantern/wiki/I18n-and-Localization)
+* [Dynamic Frontend File Loader](https://github.com/cfsghost/lantern/wiki/Dynamic-Frontend-File-Loader)
+* [Permissions](https://github.com/cfsghost/lantern/wiki/Permissions)
+
+# For deployment
+* [Production](https://github.com/cfsghost/lantern/wiki/Production)
