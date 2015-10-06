@@ -1,5 +1,12 @@
 Here is the place to assist you in solving problems.
 
+## Webpack command doesn't exists
+
+Try to install `webpack` to global to get command via NPM:
+```bash
+nam install -g webpack
+```
+
 ## Third-party Authorization Doesn't Work
 
 There are two possibilities cause it is happened.
