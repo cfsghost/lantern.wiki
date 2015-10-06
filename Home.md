@@ -6,6 +6,7 @@ Here is the documentation for people who want to do secondary development work w
 * [Installation Guide](https://github.com/cfsghost/lantern/wiki/Installation-Guide)
 * [Configurations](https://github.com/cfsghost/lantern/wiki/Configurations)
 * [Administrator Account](https://github.com/cfsghost/lantern/wiki/Administrator-Account)
+* [Troubleshooting](https://github.com/cfsghost/lantern/wiki/Troubleshooting)
 
 **For developer:**
 * [Customization Guide](https://github.com/cfsghost/lantern/wiki/Customization-Guide)
