@@ -4,6 +4,7 @@ In order to widely use new features of ECMAScript and technologies, the system e
 
 * Node.js 0.12+ or io.js
 * MongoDB
+* Webpack
 
 ## Step 1: Install Dependencies
 
