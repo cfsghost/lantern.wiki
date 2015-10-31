@@ -93,8 +93,8 @@ export default function *() {
         // Updating state
         state.key1++;
 
-        // Fire event to tell all of listeners that `store.Foo` was changed
-        this.dispatch('store.Foo', 'change');
+        // Fire event to tell all of listeners that `state.Foo` was changed
+        this.dispatch('state.Foo');
     });
 };
 ```
