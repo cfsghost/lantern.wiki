@@ -19,7 +19,7 @@ Replace with specific format:
 <I18n sign='foo.welcome' args={[ 'Fred', 'Stacy' ]}>Hello %s and %s!</I18n>
 ```
 
-### Translating with Inline Method
+## Translating with Inline Method
 
 You might have a component which requires the text as property value. For this, attach `i18n` decorator to the class for being able to use i18n methods.
 
