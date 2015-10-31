@@ -10,7 +10,7 @@
 * [Debugging](https://github.com/cfsghost/lantern/wiki/Debugging)
 * [Third-party Authorization Enabling](https://github.com/cfsghost/lantern/wiki/Third-party-Authorization)
 * [ECMAScript 6 and 7](https://github.com/cfsghost/lantern/wiki/ES6-and-ES7)
-* [Actions and Stores](https://github.com/cfsghost/lantern/wiki/Actions-and-Stores)
+* [Actions and Stores for FLUX](https://github.com/cfsghost/lantern/wiki/Actions-and-Stores-for-FLUX)
 * [API Requests](https://github.com/cfsghost/lantern/wiki/API-Requests)
 * [I18n](https://github.com/cfsghost/lantern/wiki/I18n-and-Localization)
 * [Dynamic Frontend File Loader](https://github.com/cfsghost/lantern/wiki/Dynamic-Frontend-File-Loader)
