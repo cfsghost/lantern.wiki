@@ -21,7 +21,16 @@ Replace with specific format:
 
 ## Translating with Inline Method
 
-You might have a component which requires the text as property value. For this, attach `i18n` decorator to the class for being able to use i18n methods.
+You might have a component which requires the text as property value. For this, load and attach `@i18n` decorator to the class for being able to use i18n methods.
+
+```js
+import { i18n } from 'Decorator';
+
+@i18n
+class MyComponent extends React.Component {
+    // ...
+}
+```
 
 ```js
 <Input placeholder={this.i18n.getMessage('sign_in.email', 'E-mail address')} />
