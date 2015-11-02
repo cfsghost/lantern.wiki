@@ -14,16 +14,16 @@ class MyComponent extends React.Component {
 ## Load a Remote JavaScript File
 
 ```js
-this.script('http://cdn.jsdelivr.net/jquery/2.1.4/jquery.min.js', function() {
+this.loader.script('http://cdn.jsdelivr.net/jquery/2.1.4/jquery.min.js', function() {
     // Do something after loaded
 });
 ```
-Note that `this.script()` won't call the callback function on server rendering. 
+Note that `this.loader.script()` won't call the callback function on server rendering. 
 
 ## Load multiple JavaScript Files
 
 ```js
-this.script([
+this.loader.script([
     'http://cdn.jsdelivr.net/jquery/2.1.4/jquery.min.js',
     'cdn.jsdelivr.net/semantic-ui/2.0.7/semantic.min.js'
 ], function() {
@@ -34,7 +34,7 @@ this.script([
 ## Load Remote CSS Files
 
 ```js
-this.css('http://cdn.jsdelivr.net/semantic-ui/2.0.7/semantic.min.css', function() {
+this.loader.css('http://cdn.jsdelivr.net/semantic-ui/2.0.7/semantic.min.css', function() {
     // Do something after loaded
 });
 ```
