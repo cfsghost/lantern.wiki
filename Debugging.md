@@ -10,7 +10,7 @@ webpack -d
 
 ## Enable Hot Loading
 
-Front-end engineer always love hot loading mechanism because it can speed up development process. Just start your service with `dev` option:
+Front-end engineer always love hot loading mechanism because it can speed up development process. Just start your service with `dev` option to enable it:
 ```bash
 node app.js dev
 ```
