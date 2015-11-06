@@ -21,5 +21,10 @@ Here is the documentation for people who want to do secondary development work w
 * [Window Extension](https://github.com/cfsghost/lantern/wiki/Window-Extension)
 * [PreAction for React Component](https://github.com/cfsghost/lantern/wiki/PreAction-for-React-Component)
 
+***
+
+* **Decorators**
+  * [Page](https://github.com/cfsghost/lantern/wiki/Page-Decorator)
+
 **For deployment**
 * [Production](https://github.com/cfsghost/lantern/wiki/Production)
