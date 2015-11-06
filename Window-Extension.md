@@ -16,3 +16,10 @@ The store will be updated when window status of browser is actually changed, so 
 this.flux.on('state.Window', Fluky.bindListener(this.onWindowChanged));
 this.flux.off('state.Window', this.onWindowChanged);
 ```
+
+## Page Title
+
+You can change page title by accessing Window store:
+```js
+this.flux.dispatch('action.Window.setTitle', 'My Page');
+```
