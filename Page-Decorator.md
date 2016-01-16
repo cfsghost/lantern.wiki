@@ -11,3 +11,22 @@ class MyPage extends React.Component {
     // ...
 }
 ```
+
+## Open Graph Meta Tags
+
+Sharing a link to Facebook is good for promoting and advertising. Facebook is using a protocol called `Open Graph Meta Tags` to recognize a link and its content. By customizing metadata, we can describe the details and cover photo for page to tell Facebook what kind of content is exactly we have. 
+
+```js
+import { page } from 'Decorator';
+
+@page({
+    title: 'My Page',
+    ogMeta: {
+        'og:title': 'My Page',
+        'og:image': 'http://example.com/test.jpg'
+    }
+});
+class MyPage extends React.Component {
+    // ...
+}
+```
