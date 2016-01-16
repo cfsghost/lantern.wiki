@@ -20,12 +20,12 @@ Here is the documentation for people who want to do secondary development work w
 * [Dynamic Frontend File Loader](https://github.com/cfsghost/lantern/wiki/Dynamic-Frontend-File-Loader)
 * [Permissions](https://github.com/cfsghost/lantern/wiki/Permissions)
 * [Window Extension](https://github.com/cfsghost/lantern/wiki/Window-Extension)
-* [PreAction for React Component](https://github.com/cfsghost/lantern/wiki/PreAction-for-React-Component)
 
 ***
 
 * **Decorators**
-  * [Page](https://github.com/cfsghost/lantern/wiki/Page-Decorator)
+  * [preaction](https://github.com/cfsghost/lantern/wiki/PreAction-for-React-Component)
+  * [page](https://github.com/cfsghost/lantern/wiki/Page-Decorator)
   * [wait](https://github.com/cfsghost/lantern/wiki/@wait-decorator)
 
 
