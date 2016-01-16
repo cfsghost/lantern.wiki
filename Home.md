@@ -26,6 +26,8 @@ Here is the documentation for people who want to do secondary development work w
 
 * **Decorators**
   * [Page](https://github.com/cfsghost/lantern/wiki/Page-Decorator)
+  * [wait](https://github.com/cfsghost/lantern/wiki/@wait-decorator)
+
 
 **For deployment**
 * [Production](https://github.com/cfsghost/lantern/wiki/Production)
