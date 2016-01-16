@@ -30,3 +30,26 @@ class MyPage extends React.Component {
     // ...
 }
 ```
+
+## Advance Usage
+
+You might want to set window title or meta data by using information of store. `@page` decorator allows to give a function to do works and process data then set page properties.
+
+```js
+import { page } from 'Decorator';
+
+@page((handle) => {
+
+    return {
+        title: handle.flux.getState('Friends').name,
+        ogMeta: {
+            'og:title': handle.flux.getState('Friends').name,
+            'og:image': 'http://example.com/' + handle.flux.getState('Friends').avatar + '.jpg'
+        }
+    };
+});
+class MyPage extends React.Component {
+    // ...
+}
+```
+Note that getting waited for updates of specific store is possible, just using `@wait` decorator to make it.
