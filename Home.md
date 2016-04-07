@@ -24,7 +24,7 @@ Here is the documentation for people who want to do secondary development work w
 ***
 
 * **Decorators**
-  * [preaction](https://github.com/cfsghost/lantern/wiki/PreAction-for-React-Component)
+  * [preAction](https://github.com/cfsghost/lantern/wiki/PreAction-for-React-Component)
   * [page](https://github.com/cfsghost/lantern/wiki/Page-Decorator)
   * [wait](https://github.com/cfsghost/lantern/wiki/@wait-decorator)
 
